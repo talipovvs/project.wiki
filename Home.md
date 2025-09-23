@@ -4,5 +4,5 @@
 - [Оценка идей](Оценка-идей)  
 
 Эксперты 
- [@t9rem_86](https://github.com/t9rem_86)
+ [Терентьев Владислав](https://github.com/t9rem_86)
  [@expertB](https://github.com/expertB)
